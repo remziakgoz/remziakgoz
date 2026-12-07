@@ -52,11 +52,11 @@ A habit tracker that should feel more like a game than a chore: a little pet liv
 Every week I write down what happened: what shipped, what broke, and what I learned building apps alone.
 
 <!-- BLOG-POST-LIST:START -->
+- [Weekly Indie Log #65](https://remziakgoz.substack.com/p/weekly-indie-log-65)
 - [Weekly Indie Log #64](https://remziakgoz.substack.com/p/weekly-indie-log-64)
 - [Weekly Indie Log #63](https://remziakgoz.substack.com/p/weekly-indie-log-63)
 - [Weekly Indie Log #62](https://remziakgoz.substack.com/p/weekly-indie-log-62)
 - [Weekly Indie Log #61](https://remziakgoz.substack.com/p/weekly-indie-log-61)
-- [Weekly Indie Log #60](https://remziakgoz.substack.com/p/weekly-indie-log-60)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Read them all on Substack](https://remziakgoz.substack.com)
