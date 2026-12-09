@@ -1,14 +1,31 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png" />
-  <img alt="Remzi Akgöz, indie app developer building CoffeePomodoro for Android, iOS and Mac" src="assets/banner-dark.png" width="100%" />
+  <img alt="Remzi Akgöz, indie app developer building Pawtine and CoffeePomodoro" src="assets/banner-dark.png" width="100%" />
 </picture>
 
 <br />
 
-I build small, cozy apps on my own, from the first line of code to the store page and the reply to your review. Most of my days go into **CoffeePomodoro**, a focus timer where every session fills a cup. It runs on Android, iOS and the Mac from one Kotlin Multiplatform codebase, with a native SwiftUI app on the Mac.
+I build small, cozy apps on my own, from the first line of code to the store page and the reply to your review. Right now that's two apps: **Pawtine**, a habit tracker where a little pet lives off your habits, and **CoffeePomodoro**, a focus timer where every session fills a cup. Both share one Kotlin Multiplatform codebase across Android and iOS, and CoffeePomodoro has a native SwiftUI app on the Mac too.
 
 I write about it every week in public, numbers and mistakes included.
+
+## <img src="assets/pawtine-icon-title.png" width="26" height="31" align="absmiddle" alt="" /> Pawtine
+
+<a href="https://pawtine.co"><img src="assets/pawtine-screens.jpg" alt="Pawtine screenshots" width="100%" /></a>
+
+A habit tracker with a pet. Every habit you keep makes Poyo's day, pays coins for new outfits and walks Poyo a little further along a cozy map.
+
+- **New:** out on the App Store since **December 9, 2026**
+- Daily habits, weekly habits and habits to quit, with a grid that fills up as you go
+- Better with friends: cheer each other on, send stickers, team up or race for the day
+- Available in **44 languages**, iPhone now and Android soon
+
+<p>
+  <a href="https://apps.apple.com/app/id6838802238"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Download on the App Store" /></a>
+  <img src="https://img.shields.io/badge/Google_Play-coming_soon-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play, coming soon" />
+  <a href="https://pawtine.co"><img src="https://img.shields.io/badge/pawtine.co-5FAE4E?style=for-the-badge&logoColor=white" alt="Website" /></a>
+</p>
 
 ## <img src="assets/icon-title.png" width="26" height="31" align="absmiddle" alt="" /> CoffeePomodoro
 
@@ -16,7 +33,7 @@ I write about it every week in public, numbers and mistakes included.
 
 A Pomodoro timer that feels like a coffee break. Pick a drink, focus while it drains, and watch your cups add up.
 
-- **50K+ downloads** and a **4.9 ★** rating on Google Play
+- **70K+ downloads** and a **4.9 ★** rating on Google Play
 - Available in **44 languages**
 - Android, iPhone, iPad and **Mac**, with your tasks and streak synced across them
 - App blocking, focus sounds, cozy scenes, widgets and a lot of small details people asked for
@@ -27,10 +44,6 @@ A Pomodoro timer that feels like a coffee break. Pick a drink, focus while it dr
   <a href="https://apps.apple.com/app/id6756186616?platform=mac"><img src="https://img.shields.io/badge/Mac_App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download on the Mac App Store" /></a>
   <a href="https://coffeepomodoro.com"><img src="https://img.shields.io/badge/coffeepomodoro.com-C8620E?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Website" /></a>
 </p>
-
-## 🐾 Brewing next
-
-A habit tracker that should feel more like a game than a chore: a little pet lives off your habits. Coming soon to iPhone & Android.
 
 ## 🧰 What I work with
 
@@ -81,4 +94,4 @@ Every week I write down what happened: what shipped, what broke, and what I lear
   <a href="mailto:remziakgoz01@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-<sub>Thanks for stopping by. If you use CoffeePomodoro, I read every message. – Remzi</sub>
+<sub>Thanks for stopping by. If you use Pawtine or CoffeePomodoro, I read every message. – Remzi</sub>
