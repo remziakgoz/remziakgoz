@@ -65,11 +65,11 @@ A Pomodoro timer that feels like a coffee break. Pick a drink, focus while it dr
 Every week I write down what happened: what shipped, what broke, and what I learned building apps alone.
 
 <!-- BLOG-POST-LIST:START -->
+- [Weekly Indie Log #67](https://remziakgoz.substack.com/p/weekly-indie-log-67)
 - [Weekly Indie Log #66](https://remziakgoz.substack.com/p/weekly-indie-log-66)
 - [Weekly Indie Log #65](https://remziakgoz.substack.com/p/weekly-indie-log-65)
 - [Weekly Indie Log #64](https://remziakgoz.substack.com/p/weekly-indie-log-64)
 - [Weekly Indie Log #63](https://remziakgoz.substack.com/p/weekly-indie-log-63)
-- [Weekly Indie Log #62](https://remziakgoz.substack.com/p/weekly-indie-log-62)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [Read them all on Substack](https://remziakgoz.substack.com)
